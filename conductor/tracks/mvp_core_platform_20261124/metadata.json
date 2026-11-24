@@ -1,0 +1,8 @@
+{
+  "track_id": "mvp_core_platform_20261124",
+  "type": "feature",
+  "status": "completed",
+  "created_at": "2026-11-24T12:00:00Z",
+  "updated_at": "2026-11-24T15:00:00Z",
+  "description": "Build MVP Core Platform for MaestrIQ (Agentic Workflow & Automation CLI)"
+}
