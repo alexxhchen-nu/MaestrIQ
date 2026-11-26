@@ -125,3 +125,9 @@ MaestrIQ 全程采用 **Conductor** 规范驱动开发（Spec-Driven Development
 CI=true pytest --cov=src/agentic_cli
 ruff check src tests
 ```
+
+---
+
+<p align="center">
+  <a href="https://github.com/oil-oil/beautify-github-readme"><img src="./assets/readme/made-with-beautify.svg" width="300" alt="README made with beautify-github-readme"></a>
+</p>

@@ -125,3 +125,9 @@ MaestrIQ is built and verified with the **Conductor** Spec-Driven Development wo
 CI=true pytest --cov=src/agentic_cli
 ruff check src tests
 ```
+
+---
+
+<p align="center">
+  <a href="https://github.com/oil-oil/beautify-github-readme"><img src="./assets/readme/made-with-beautify.svg" width="300" alt="README made with beautify-github-readme"></a>
+</p>
