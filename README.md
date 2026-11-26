@@ -6,22 +6,6 @@
   <img src="./assets/readme/en/hero.svg" width="100%" alt="MaestrIQ purple textart.sh ASCII heading banner and live CLI terminal workflow proof showing risk-tiered file organization and disk verification.">
 </p>
 
-<div align="center">
-
-```text
-╔══════════════════════════════════════════════════════════════════════════╗
-║   ███╗   ███╗ █████╗ ███████╗███████╗████████╗██████╗ ██╗ ██████╗        ║
-║   ████╗ ████║██╔══██╗██╔════╝██╔════╝╚══██╔══╝██╔══██╗██║██╔═══██╗       ║
-║   ██╔████╔██║███████║█████╗  ███████╗   ██║   ██████╔╝██║██║   ██║       ║
-║   ██║╚██╔╝██║██╔══██║██╔══╝  ╚════██║   ██║   ██╔══██╗██║██║▄▄ ██║       ║
-║   ██║ ╚═╝ ██║██║  ██║███████╗███████║   ██║   ██║  ██║██║╚██████╔╝       ║
-║   ╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝╚══════╝   ╚═╝   ╚═╝  ╚═╝╚═╝ ╚══▀▀═╝        ║
-║   TEXTART.SH // PLAIN-ENGLISH FILE & TASK ORCHESTRATION WITH GUARDRAILS  ║
-╚══════════════════════════════════════════════════════════════════════════╝
-```
-
-</div>
-
 **MaestrIQ** is an approachable Python CLI assistant built for **everyday, non-technical users**—not just programmers. Describe what you want to do with a folder in plain English (for example, *"Organize my messy Downloads folder and write a summary report"*), and MaestrIQ turns your request into a numbered checklist, previews every file change before touching disk, and verifies every step after execution.
 
 ---
