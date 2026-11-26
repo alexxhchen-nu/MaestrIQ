@@ -23,7 +23,9 @@ htmlcov/
 .android/
 .bash_logout
 .bashrc
+.cache/
 .gemini/
 .gradle/
 .profile
+alexxhchen-nu/
 *.db

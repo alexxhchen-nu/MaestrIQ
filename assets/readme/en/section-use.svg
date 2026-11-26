@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title desc">
+  <title id="title">03 · Start in 30 Seconds (Zero-Config or Live AI)</title>
+  <desc id="desc">Section 03 heading banner in purple: quick start commands for demo, wizard, run, and history.</desc>
+  <defs>
+    <pattern id="g03" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#C084FC" stroke-opacity=".07"/>
+    </pattern>
+    <linearGradient id="bg03" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#130921"/>
+      <stop offset="1" stop-color="#1F1037"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="150" rx="22" fill="url(#bg03)" stroke="#581C87" stroke-width="1.5"/>
+  <rect width="1200" height="150" rx="22" fill="url(#g03)"/>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+    <text x="54" y="38" fill="#C084FC" font-size="14" font-weight="700" letter-spacing="2.4">╔══ TEXTART.SH // 03 · QUICK START &amp; CLI COMMANDS ══╗</text>
+  </g>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+    <rect x="54" y="52" width="64" height="5" rx="2.5" fill="#4ADE80"/>
+    <text x="54" y="108" fill="#FAF5FF" font-size="40" font-weight="800">Try the safe interactive demo in one command</text>
+    <text x="1065" y="114" fill="#C084FC" fill-opacity=".16" font-size="78" font-weight="800">03</text>
+    <circle cx="1032" cy="102" r="7" fill="#4ADE80"/>
+  </g>
+</svg>

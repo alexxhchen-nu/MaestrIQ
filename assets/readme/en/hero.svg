@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">MaestrIQ — Agentic Workflow and File Orchestration CLI</title>
+  <desc id="desc">Purple textart.sh ASCII heading banner for MaestrIQ paired with a real CLI terminal proof showing risk-tiered file organization and disk verification.</desc>
+  <defs>
+    <pattern id="purple-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#C084FC" stroke-opacity=".07"/>
+    </pattern>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D0814"/>
+      <stop offset=".55" stop-color="#150C24"/>
+      <stop offset="1" stop-color="#1E1035"/>
+    </linearGradient>
+    <linearGradient id="purple-glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E879F9"/>
+      <stop offset=".5" stop-color="#C084FC"/>
+      <stop offset="1" stop-color="#9333EA"/>
+    </linearGradient>
+    <linearGradient id="term-border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A855F7" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#6B21A8" stop-opacity=".3"/>
+    </linearGradient>
+    <clipPath id="hero-clip">
+      <rect width="1200" height="440" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#hero-clip)">
+    <rect width="1200" height="440" rx="28" fill="url(#bg-grad)"/>
+    <rect width="1200" height="440" rx="28" fill="url(#purple-grid)"/>
+    <circle cx="240" cy="80" r="210" fill="#9333EA" fill-opacity=".14"/>
+    <circle cx="1020" cy="360" r="240" fill="#C084FC" fill-opacity=".10"/>
+
+    <!-- Top status eyebrow -->
+    <g transform="translate(52 34)" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">
+      <rect width="388" height="30" rx="15" fill="#24143D" stroke="#7E22CE" stroke-width="1.2"/>
+      <circle cx="18" cy="15" r="5" fill="#A855F7"/>
+      <text x="34" y="20" fill="#E9D5FF" font-size="13.5" font-weight="700" letter-spacing="1.4">TEXTART.SH // AGENT-DRIVEN CLI</text>
+    </g>
+
+    <!-- Left Column: Purple textart.sh ASCII Heading Banner + Value Prop -->
+    <g transform="translate(52 84)">
+      <!-- ASCII Art Container Box -->
+      <rect x="0" y="0" width="585" height="174" rx="18" fill="#120920" fill-opacity=".88" stroke="#6B21A8" stroke-width="1.5"/>
+      <rect x="16" y="14" width="94" height="20" rx="6" fill="#2E1065"/>
+      <text x="26" y="28" fill="#D8B4FE" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="1">textart.sh</text>
+      <text x="435" y="28" fill="#A855F7" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5">v0.1.0 · PYTHON 3.12+</text>
+
+      <!-- Purple Block ASCII Art for MAESTRIQ -->
+      <g transform="translate(20 50)" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Courier New',monospace" font-size="12.2" font-weight="700" xml:space="preserve">
+        <text x="0" y="14" fill="#F0ABFC">███╗   ███╗ █████╗ ███████╗███████╗████████╗██████╗ ██╗ ██████╗ </text>
+        <text x="0" y="30" fill="#E879F9">████╗ ████║██╔══██╗██╔════╝██╔════╝╚══██╔══╝██╔══██╗██║██╔═══██╗</text>
+        <text x="0" y="46" fill="#D946EF">██╔████╔██║███████║█████╗  ███████╗   ██║   ██████╔╝██║██║   ██║</text>
+        <text x="0" y="62" fill="#C084FC">██║╚██╔╝██║██╔══██║██╔══╝  ╚════██║   ██║   ██╔══██╗██║██║▄▄ ██║</text>
+        <text x="0" y="78" fill="#A855F7">██║ ╚═╝ ██║██║  ██║███████╗███████║   ██║   ██║  ██║██║╚██████╔╝</text>
+        <text x="0" y="94" fill="#9333EA">╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝╚══════╝   ╚═╝   ╚═╝  ╚═╝╚═╝ ╚══▀▀═╝ </text>
+      </g>
+
+      <!-- Subtitle & Plain-language value -->
+      <g transform="translate(4 206)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif">
+        <text x="0" y="18" fill="#FAF5FF" font-size="27" font-weight="800" letter-spacing="-0.4">Orchestrate everyday files in plain English.</text>
+        <text x="0" y="52" fill="#D8B4FE" font-size="19" font-weight="500">Preview every file move, confirm by risk tier, and verify on disk.</text>
+      </g>
+
+      <!-- 3 Feature Badges -->
+      <g transform="translate(0 284)" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" font-weight="700">
+        <rect x="0" y="0" width="182" height="36" rx="10" fill="#1F1235" stroke="#7E22CE"/>
+        <circle cx="18" cy="18" r="5" fill="#4ADE80"/>
+        <text x="32" y="23" fill="#F3E8FF">3-TIER GUARDRAILS</text>
+
+        <rect x="196" y="0" width="182" height="36" rx="10" fill="#1F1235" stroke="#7E22CE"/>
+        <circle cx="214" cy="18" r="5" fill="#C084FC"/>
+        <text x="228" y="23" fill="#F3E8FF">[✓] DISK VERIFIED</text>
+
+        <rect x="392" y="0" width="193" height="36" rx="10" fill="#1F1235" stroke="#7E22CE"/>
+        <circle cx="410" cy="18" r="5" fill="#FBBF24"/>
+        <text x="424" y="23" fill="#F3E8FF">ZERO-CONFIG OFFLINE</text>
+      </g>
+    </g>
+
+    <!-- Right Column: Live Terminal Proof Window -->
+    <g transform="translate(668 38)">
+      <rect x="6" y="8" width="484" height="366" rx="20" fill="#05020A" fill-opacity=".6"/>
+      <rect width="484" height="366" rx="20" fill="#130A21" stroke="url(#term-border)" stroke-width="1.8"/>
+
+      <!-- Terminal Top Bar -->
+      <rect width="484" height="42" rx="20" fill="#1D1033"/>
+      <rect y="24" width="484" height="18" fill="#1D1033"/>
+      <circle cx="24" cy="21" r="6" fill="#F43F5E"/>
+      <circle cx="44" cy="21" r="6" fill="#FBBF24"/>
+      <circle cx="64" cy="21" r="6" fill="#4ADE80"/>
+      <text x="242" y="26" text-anchor="middle" fill="#C4B5FD" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="600">agent demo --path ./Downloads</text>
+
+      <!-- Terminal Content -->
+      <g transform="translate(22 64)" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5">
+        <text x="0" y="0" fill="#A855F7" font-weight="700">$ agent run "Organize my files &amp; write report"</text>
+
+        <!-- Step 1 Card -->
+        <rect x="0" y="16" width="440" height="58" rx="10" fill="#1B102E" stroke="#3B1D6E"/>
+        <text x="14" y="38" fill="#FAF5FF" font-weight="700">Step 1 · Inspect Folder Contents</text>
+        <rect x="294" y="22" width="132" height="22" rx="6" fill="#064E3B"/>
+        <text x="360" y="37" text-anchor="middle" fill="#4ADE80" font-size="11.5" font-weight="700">LOW · READ_ONLY</text>
+        <text x="14" y="60" fill="#4ADE80" font-size="12.5">[✓] Verified: Scanned 5 file(s) and 0 folder(s).</text>
+
+        <!-- Step 2 Safety Preview Card -->
+        <rect x="0" y="86" width="440" height="132" rx="10" fill="#1F1137" stroke="#A855F7" stroke-width="1.4"/>
+        <text x="14" y="108" fill="#FAF5FF" font-weight="700">Step 2 · Sort Files into Category Folders</text>
+        <rect x="282" y="92" width="144" height="22" rx="6" fill="#422006"/>
+        <text x="354" y="107" text-anchor="middle" fill="#FBBF24" font-size="11.5" font-weight="700">MED · WRITE_SAFE</text>
+        <text x="14" y="132" fill="#E9D5FF" font-size="12.5">• Move invoice_march.pdf  → Documents/</text>
+        <text x="14" y="152" fill="#E9D5FF" font-size="12.5">• Move vacation_photo.jpg → Images/</text>
+        <text x="14" y="172" fill="#E9D5FF" font-size="12.5">• Move budget_2026.csv    → Data/ (collision-safe)</text>
+        <text x="14" y="198" fill="#4ADE80" font-size="12.5" font-weight="700">[✓] Verified: 5 file(s) sorted into categories.</text>
+
+        <!-- Step 3 Card -->
+        <rect x="0" y="230" width="440" height="62" rx="10" fill="#1B102E" stroke="#3B1D6E"/>
+        <text x="14" y="252" fill="#FAF5FF" font-weight="700">Step 3 · Write Summary Report</text>
+        <text x="14" y="276" fill="#C084FC" font-size="12.5">[✓] Verified: `organization_report.md` saved + SQLite logged</text>
+      </g>
+    </g>
+  </g>
+</svg>

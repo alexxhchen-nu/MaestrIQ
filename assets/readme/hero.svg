@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">MaestrIQ — 自然语言文件整理与多步任务编排助手</title>
+  <desc id="desc">紫色 textart.sh 风格 MaestrIQ ASCII 艺术字首屏横幅，右侧展示真实的分级安全预览与磁盘核验终端界面。</desc>
+  <defs>
+    <pattern id="purple-grid-zh" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#C084FC" stroke-opacity=".07"/>
+    </pattern>
+    <linearGradient id="bg-grad-zh" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D0814"/>
+      <stop offset=".55" stop-color="#150C24"/>
+      <stop offset="1" stop-color="#1E1035"/>
+    </linearGradient>
+    <linearGradient id="term-border-zh" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A855F7" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#6B21A8" stop-opacity=".3"/>
+    </linearGradient>
+    <clipPath id="hero-clip-zh">
+      <rect width="1200" height="440" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#hero-clip-zh)">
+    <rect width="1200" height="440" rx="28" fill="url(#bg-grad-zh)"/>
+    <rect width="1200" height="440" rx="28" fill="url(#purple-grid-zh)"/>
+    <circle cx="240" cy="80" r="210" fill="#9333EA" fill-opacity=".14"/>
+    <circle cx="1020" cy="360" r="240" fill="#C084FC" fill-opacity=".10"/>
+
+    <!-- Top status eyebrow -->
+    <g transform="translate(52 34)" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'PingFang SC',monospace">
+      <rect width="410" height="30" rx="15" fill="#24143D" stroke="#7E22CE" stroke-width="1.2"/>
+      <circle cx="18" cy="15" r="5" fill="#A855F7"/>
+      <text x="34" y="20" fill="#E9D5FF" font-size="13.5" font-weight="700" letter-spacing="1.2">TEXTART.SH // 零技术门槛智能文件与任务编排 CLI</text>
+    </g>
+
+    <!-- Left Column: Purple textart.sh ASCII Heading Banner + Chinese Value Prop -->
+    <g transform="translate(52 84)">
+      <rect x="0" y="0" width="585" height="174" rx="18" fill="#120920" fill-opacity=".88" stroke="#6B21A8" stroke-width="1.5"/>
+      <rect x="16" y="14" width="94" height="20" rx="6" fill="#2E1065"/>
+      <text x="26" y="28" fill="#D8B4FE" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="1">textart.sh</text>
+      <text x="435" y="28" fill="#A855F7" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5">v0.1.0 · PYTHON 3.12+</text>
+
+      <!-- Purple Block ASCII Art for MAESTRIQ -->
+      <g transform="translate(20 50)" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Courier New',monospace" font-size="12.2" font-weight="700" xml:space="preserve">
+        <text x="0" y="14" fill="#F0ABFC">███╗   ███╗ █████╗ ███████╗███████╗████████╗██████╗ ██╗ ██████╗ </text>
+        <text x="0" y="30" fill="#E879F9">████╗ ████║██╔══██╗██╔════╝██╔════╝╚══██╔══╝██╔══██╗██║██╔═══██╗</text>
+        <text x="0" y="46" fill="#D946EF">██╔████╔██║███████║█████╗  ███████╗   ██║   ██████╔╝██║██║   ██║</text>
+        <text x="0" y="62" fill="#C084FC">██║╚██╔╝██║██╔══██║██╔══╝  ╚════██║   ██║   ██╔══██╗██║██║▄▄ ██║</text>
+        <text x="0" y="78" fill="#A855F7">██║ ╚═╝ ██║██║  ██║███████╗███████║   ██║   ██║  ██║██║╚██████╔╝</text>
+        <text x="0" y="94" fill="#9333EA">╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝╚══════╝   ╚═╝   ╚═╝  ╚═╝╚═╝ ╚══▀▀═╝ </text>
+      </g>
+
+      <!-- Subtitle & Plain-language value -->
+      <g transform="translate(4 206)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+        <text x="0" y="20" fill="#FAF5FF" font-size="28" font-weight="800">用自然语言轻松编排日常文件与多步任务</text>
+        <text x="0" y="54" fill="#D8B4FE" font-size="19.5" font-weight="500">变更前透明预览 · 三级风险护栏 · 每步磁盘核验 · 免配置离线可用</text>
+      </g>
+
+      <!-- 3 Feature Badges -->
+      <g transform="translate(0 284)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif" font-size="14" font-weight="700">
+        <rect x="0" y="0" width="182" height="36" rx="10" fill="#1F1235" stroke="#7E22CE"/>
+        <circle cx="20" cy="18" r="5" fill="#4ADE80"/>
+        <text x="34" y="23" fill="#F3E8FF">三级安全风险护栏</text>
+
+        <rect x="196" y="0" width="182" height="36" rx="10" fill="#1F1235" stroke="#7E22CE"/>
+        <circle cx="216" cy="18" r="5" fill="#C084FC"/>
+        <text x="230" y="23" fill="#F3E8FF">[✓] 步步磁盘核验</text>
+
+        <rect x="392" y="0" width="193" height="36" rx="10" fill="#1F1235" stroke="#7E22CE"/>
+        <circle cx="412" cy="18" r="5" fill="#FBBF24"/>
+        <text x="426" y="23" fill="#F3E8FF">免 Key 离线智能规划</text>
+      </g>
+    </g>
+
+    <!-- Right Column: Live Terminal Proof Window -->
+    <g transform="translate(668 38)">
+      <rect x="6" y="8" width="484" height="366" rx="20" fill="#05020A" fill-opacity=".6"/>
+      <rect width="484" height="366" rx="20" fill="#130A21" stroke="url(#term-border-zh)" stroke-width="1.8"/>
+
+      <!-- Terminal Top Bar -->
+      <rect width="484" height="42" rx="20" fill="#1D1033"/>
+      <rect y="24" width="484" height="18" fill="#1D1033"/>
+      <circle cx="24" cy="21" r="6" fill="#F43F5E"/>
+      <circle cx="44" cy="21" r="6" fill="#FBBF24"/>
+      <circle cx="64" cy="21" r="6" fill="#4ADE80"/>
+      <text x="242" y="26" text-anchor="middle" fill="#C4B5FD" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="600">agent demo --path ./Downloads</text>
+
+      <!-- Terminal Content -->
+      <g transform="translate(22 64)" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'PingFang SC',monospace" font-size="13.5">
+        <text x="0" y="0" fill="#A855F7" font-weight="700">$ agent run "整理杂乱文件夹并生成汇总报告"</text>
+
+        <!-- Step 1 Card -->
+        <rect x="0" y="16" width="440" height="58" rx="10" fill="#1B102E" stroke="#3B1D6E"/>
+        <text x="14" y="38" fill="#FAF5FF" font-weight="700">Step 1 · 安全扫描文件夹内容</text>
+        <rect x="294" y="22" width="132" height="22" rx="6" fill="#064E3B"/>
+        <text x="360" y="37" text-anchor="middle" fill="#4ADE80" font-size="11.5" font-weight="700">只读 · 自动运行</text>
+        <text x="14" y="60" fill="#4ADE80" font-size="12.5">[✓] Verified: 已扫描 5 个文件，未做任何改动</text>
+
+        <!-- Step 2 Safety Preview Card -->
+        <rect x="0" y="86" width="440" height="132" rx="10" fill="#1F1137" stroke="#A855F7" stroke-width="1.4"/>
+        <text x="14" y="108" fill="#FAF5FF" font-weight="700">Step 2 · 按类别自动归档（预览确认）</text>
+        <rect x="282" y="92" width="144" height="22" rx="6" fill="#422006"/>
+        <text x="354" y="107" text-anchor="middle" fill="#FBBF24" font-size="11.5" font-weight="700">安全写入 · 需确认</text>
+        <text x="14" y="132" fill="#E9D5FF" font-size="12.5">• Move invoice_march.pdf  → Documents/</text>
+        <text x="14" y="152" fill="#E9D5FF" font-size="12.5">• Move vacation_photo.jpg → Images/</text>
+        <text x="14" y="172" fill="#E9D5FF" font-size="12.5">• Move budget_2026.csv    → Data/ (同名防覆盖 _1)</text>
+        <text x="14" y="198" fill="#4ADE80" font-size="12.5" font-weight="700">[✓] Verified: 5 个文件已安全归档至分类目录</text>
+
+        <!-- Step 3 Card -->
+        <rect x="0" y="230" width="440" height="62" rx="10" fill="#1B102E" stroke="#3B1D6E"/>
+        <text x="14" y="252" fill="#FAF5FF" font-weight="700">Step 3 · 生成 Markdown 整理报告</text>
+        <text x="14" y="276" fill="#C084FC" font-size="12.5">[✓] Verified: `organization_report.md` 已落盘并记入 SQLite</text>
+      </g>
+    </g>
+  </g>
+</svg>

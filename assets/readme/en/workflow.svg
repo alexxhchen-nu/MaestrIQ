@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">MaestrIQ 4-Stage Verified Execution Workflow</title>
+  <desc id="desc">Four-stage pipeline: 01 Plain-English Goal and AI/Offline Planner, 02 Dry-Run Safety Preview and Confirmation, 03 Collision-Safe Tool Execution, 04 Post-Step Disk Verification and SQLite Audit Log.</desc>
+  <defs>
+    <linearGradient id="wf-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#130A22"/>
+      <stop offset="1" stop-color="#1D1036"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="340" rx="26" fill="url(#wf-bg)" stroke="#581C87" stroke-width="1.5"/>
+
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+    <text x="52" y="48" fill="#C084FC" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="2">ORCHESTRATION ARCHITECTURE · PLANNER → PREVIEW → TOOLS → VERIFIER</text>
+    <text x="52" y="88" fill="#FAF5FF" font-size="30" font-weight="800">Every step is planned, previewed, verified on disk, and audited</text>
+
+    <!-- Connector line -->
+    <path d="M210 212 H990" stroke="#7E22CE" stroke-width="3" stroke-dasharray="8 8"/>
+
+    <!-- Stage 1 -->
+    <g transform="translate(52 124)">
+      <rect width="256" height="172" rx="16" fill="#180E2C" stroke="#7E22CE" stroke-width="1.5"/>
+      <circle cx="34" cy="34" r="18" fill="#9333EA"/>
+      <text x="34" y="39" text-anchor="middle" fill="#FAF5FF" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700">01</text>
+      <text x="64" y="40" fill="#FAF5FF" font-size="20" font-weight="750">Plan</text>
+      <text x="20" y="78" fill="#D8B4FE" font-size="18">LiteLLM AI or built-in</text>
+      <text x="20" y="104" fill="#D8B4FE" font-size="18">Zero-Config Offline</text>
+      <text x="20" y="130" fill="#D8B4FE" font-size="18">Fallback Planner.</text>
+      <text x="20" y="156" fill="#A855F7" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5">planner.py · Pydantic v2</text>
+    </g>
+
+    <!-- Stage 2 -->
+    <g transform="translate(332 124)">
+      <rect width="256" height="172" rx="16" fill="#180E2C" stroke="#A855F7" stroke-width="1.5"/>
+      <circle cx="34" cy="34" r="18" fill="#A855F7"/>
+      <text x="34" y="39" text-anchor="middle" fill="#0F0819" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700">02</text>
+      <text x="64" y="40" fill="#FAF5FF" font-size="20" font-weight="750">Preview</text>
+      <text x="20" y="78" fill="#D8B4FE" font-size="18">Dry-run file preview</text>
+      <text x="20" y="104" fill="#D8B4FE" font-size="18">panel with color-coded</text>
+      <text x="20" y="130" fill="#D8B4FE" font-size="18">risk badges &amp; prompts.</text>
+      <text x="20" y="156" fill="#E879F9" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5">ui.py · preview_tool_action</text>
+    </g>
+
+    <!-- Stage 3 -->
+    <g transform="translate(612 124)">
+      <rect width="256" height="172" rx="16" fill="#180E2C" stroke="#C084FC" stroke-width="1.5"/>
+      <circle cx="34" cy="34" r="18" fill="#C084FC"/>
+      <text x="34" y="39" text-anchor="middle" fill="#0F0819" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700">03</text>
+      <text x="64" y="40" fill="#FAF5FF" font-size="20" font-weight="750">Execute</text>
+      <text x="20" y="78" fill="#D8B4FE" font-size="18">Sort into 5 category</text>
+      <text x="20" y="104" fill="#D8B4FE" font-size="18">folders or rename with</text>
+      <text x="20" y="130" fill="#D8B4FE" font-size="18">` _1 ` duplicate safety.</text>
+      <text x="20" y="156" fill="#C084FC" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5">tools.py · orchestrator.py</text>
+    </g>
+
+    <!-- Stage 4 -->
+    <g transform="translate(892 124)">
+      <rect width="256" height="172" rx="16" fill="#180E2C" stroke="#4ADE80" stroke-width="1.5"/>
+      <circle cx="34" cy="34" r="18" fill="#4ADE80"/>
+      <text x="34" y="39" text-anchor="middle" fill="#052E16" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700">04</text>
+      <text x="64" y="40" fill="#FAF5FF" font-size="20" font-weight="750">Verify &amp; Log</text>
+      <text x="20" y="78" fill="#D8B4FE" font-size="18">Independent disk check</text>
+      <text x="20" y="104" fill="#D8B4FE" font-size="18">`[✓] Verified` + local</text>
+      <text x="20" y="130" fill="#D8B4FE" font-size="18">SQLite run history.</text>
+      <text x="20" y="156" fill="#4ADE80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5">verifier.py · storage.py</text>
+    </g>
+  </g>
+</svg>

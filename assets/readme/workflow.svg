@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">MaestrIQ 四步核验执行工作流</title>
+  <desc id="desc">四步闭环架构：01 智能/离线规划、02 干跑安全预览与分级确认、03 防冲突安全文件工具执行、04 独立磁盘核验与 SQLite 本地审计记录。</desc>
+  <defs>
+    <linearGradient id="wf-bg-zh" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#130A22"/>
+      <stop offset="1" stop-color="#1D1036"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="340" rx="26" fill="url(#wf-bg-zh)" stroke="#581C87" stroke-width="1.5"/>
+
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+    <text x="52" y="48" fill="#C084FC" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="2">ORCHESTRATION ARCHITECTURE · 规划 → 预览 → 执行 → 核验归档</text>
+    <text x="52" y="88" fill="#FAF5FF" font-size="30" font-weight="800">每一步都经过结构化校验、干跑预览、磁盘复核与本地数据库审计</text>
+
+    <!-- Connector line -->
+    <path d="M210 212 H990" stroke="#7E22CE" stroke-width="3" stroke-dasharray="8 8"/>
+
+    <!-- Stage 1 -->
+    <g transform="translate(52 124)">
+      <rect width="256" height="172" rx="16" fill="#180E2C" stroke="#7E22CE" stroke-width="1.5"/>
+      <circle cx="34" cy="34" r="18" fill="#9333EA"/>
+      <text x="34" y="39" text-anchor="middle" fill="#FAF5FF" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700">01</text>
+      <text x="64" y="40" fill="#FAF5FF" font-size="21" font-weight="750">智能/离线规划</text>
+      <text x="20" y="78" fill="#D8B4FE" font-size="18">支持 LiteLLM 大模型与</text>
+      <text x="20" y="104" fill="#D8B4FE" font-size="18">免配置离线兜底规划器，</text>
+      <text x="20" y="130" fill="#D8B4FE" font-size="18">生成严格分步清单。</text>
+      <text x="20" y="156" fill="#A855F7" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5">planner.py · Pydantic v2</text>
+    </g>
+
+    <!-- Stage 2 -->
+    <g transform="translate(332 124)">
+      <rect width="256" height="172" rx="16" fill="#180E2C" stroke="#A855F7" stroke-width="1.5"/>
+      <circle cx="34" cy="34" r="18" fill="#A855F7"/>
+      <text x="34" y="39" text-anchor="middle" fill="#0F0819" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700">02</text>
+      <text x="64" y="40" fill="#FAF5FF" font-size="21" font-weight="750">干跑安全预览</text>
+      <text x="20" y="78" fill="#D8B4FE" font-size="18">在真正移动或重命名前</text>
+      <text x="20" y="104" fill="#D8B4FE" font-size="18">展示变更预览面板与风</text>
+      <text x="20" y="130" fill="#D8B4FE" font-size="18">险徽章，按需请求确认。</text>
+      <text x="20" y="156" fill="#E879F9" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5">ui.py · preview_tool_action</text>
+    </g>
+
+    <!-- Stage 3 -->
+    <g transform="translate(612 124)">
+      <rect width="256" height="172" rx="16" fill="#180E2C" stroke="#C084FC" stroke-width="1.5"/>
+      <circle cx="34" cy="34" r="18" fill="#C084FC"/>
+      <text x="34" y="39" text-anchor="middle" fill="#0F0819" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700">03</text>
+      <text x="64" y="40" fill="#FAF5FF" font-size="21" font-weight="750">安全工具执行</text>
+      <text x="20" y="78" fill="#D8B4FE" font-size="18">自动归入 5 大分类目录</text>
+      <text x="20" y="104" fill="#D8B4FE" font-size="18">或批量添加前缀，内置</text>
+      <text x="20" y="130" fill="#D8B4FE" font-size="18">`_1` 同名防覆盖保护。</text>
+      <text x="20" y="156" fill="#C084FC" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5">tools.py · orchestrator.py</text>
+    </g>
+
+    <!-- Stage 4 -->
+    <g transform="translate(892 124)">
+      <rect width="256" height="172" rx="16" fill="#180E2C" stroke="#4ADE80" stroke-width="1.5"/>
+      <circle cx="34" cy="34" r="18" fill="#4ADE80"/>
+      <text x="34" y="39" text-anchor="middle" fill="#052E16" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700">04</text>
+      <text x="64" y="40" fill="#FAF5FF" font-size="21" font-weight="750">磁盘核验与审计</text>
+      <text x="20" y="78" fill="#D8B4FE" font-size="18">独立校验器确认文件已</text>
+      <text x="20" y="104" fill="#D8B4FE" font-size="18">落盘 `[✓] Verified`，</text>
+      <text x="20" y="130" fill="#D8B4FE" font-size="18">并写入 SQLite 历史库。</text>
+      <text x="20" y="156" fill="#4ADE80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5">verifier.py · storage.py</text>
+    </g>
+  </g>
+</svg>
